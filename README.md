@@ -30,6 +30,8 @@ Two business management platforms that I designed, developed and host end to end
 
 **Built with** Next.js, React, TypeScript, Tailwind CSS, Drizzle ORM, Postgres and Docker.
 
+**Read more:** the [case study](https://github.com/YusufKundawala2304/business-platform-case-study) with screenshots and decisions, and the [deploy kit](https://github.com/YusufKundawala2304/compose-deploy-kit) I made from its deployment scripts.
+
 ## The compose file
 
 ```yaml

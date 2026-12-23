@@ -69,7 +69,7 @@ volumes:
 | :-- | :-- |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,tailwind" height="44" alt="TypeScript, React, Next.js, Angular, Tailwind CSS" /> |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,dotnet,cs" height="44" alt="Node.js, NestJS, .NET, C#" /> |
-| **Data** | <img src="https://skillicons.dev/icons?i=postgres" height="44" alt="PostgreSQL" /> &nbsp; SQL Server, TypeORM, EF Core, Drizzle |
+| **Data** | <img src="https://skillicons.dev/icons?i=postgres" height="44" alt="PostgreSQL" /> <img src="./assets/icons-data.svg" height="44" alt="SQL Server, TypeORM, EF Core, Drizzle" /> |
 | **Cloud** | <img src="https://skillicons.dev/icons?i=aws,terraform,kubernetes,docker,linux" height="44" alt="AWS, Terraform, Kubernetes, Docker, Linux" /> |
 | **Delivery** | <img src="https://skillicons.dev/icons?i=git,github,bash" height="44" alt="Git, GitHub, Bash" /> |
 
